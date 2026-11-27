@@ -1,0 +1,13 @@
+{
+  "name": "handcrafted",
+  "owner": {
+    "name": "Handcrafted contributors"
+  },
+  "plugins": [
+    {
+      "name": "handcrafted",
+      "source": "./",
+      "description": "Make games that don't feel AI-made: audit, art direction, game UI, writing, audio, performance, player respect, store page and honest AI disclosure."
+    }
+  ]
+}
