@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Flag LLM-sounding phrases in a game's player-facing text.
 
-Usage: python3 lint_text.py <file-or-folder> [more paths...] [--list references/llm-tells.md]
+Usage: python3 lint_text.py <file-or-folder> [more paths...] [--list terms.md] [--allow words.txt] [--warn]
+  --allow  words this game uses on purpose (default: .handcrafted-allow in the first folder)
+  --warn   always exit 0 (report only, for CI)
 
 Reads words and regex patterns from llm-tells.md (all sections; lines under a heading are terms) and prints
 "path:line: [term] text". Exit code 1 if anything was found. No dependencies.
@@ -49,6 +51,8 @@ def candidates(paths):
 def main(argv):
     here = os.path.dirname(os.path.abspath(__file__))
     list_path = os.path.join(here, "..", "references", "llm-tells.md")
+    allow_path = None
+    warn_only = False
     args = []
     i = 0
     while i < len(argv):
@@ -56,12 +60,30 @@ def main(argv):
             list_path = argv[i + 1]
             i += 2
             continue
+        if argv[i] == "--allow" and i + 1 < len(argv):
+            allow_path = argv[i + 1]
+            i += 2
+            continue
+        if argv[i] == "--warn":
+            warn_only = True
+            i += 1
+            continue
         args.append(argv[i])
         i += 1
     if not args:
         print(__doc__)
         return 2
-    terms = load_terms(list_path)
+    # Words that belong to this game (e.g. "delve" in a dungeon game): one per line in .handcrafted-allow at the
+    # first path given, or in the file passed with --allow.
+    if allow_path is None:
+        first = args[0] if os.path.isdir(args[0]) else os.path.dirname(os.path.abspath(args[0]))
+        candidate = os.path.join(first, ".handcrafted-allow")
+        allow_path = candidate if os.path.exists(candidate) else None
+    allowed = set()
+    if allow_path:
+        with open(allow_path, encoding="utf-8") as f:
+            allowed = {l.strip().lower() for l in f if l.strip() and not l.startswith("#")}
+    terms = [(t, rx) for t, rx in load_terms(list_path) if t.lower() not in allowed]
     hits = 0
     for path in candidates(args):
         ext = os.path.splitext(path)[1].lower()
@@ -78,7 +100,8 @@ def main(argv):
                         hits += 1
                         print(f"{path}:{n}: [{term}] {chunk.strip()[:160]}")
     print(f"\n{hits} hit(s). Each is a line to reread in a character's voice, not an automatic error.")
-    return 1 if hits else 0
+    print("No hits does not mean the text isn't AI-written; this only catches common phrasing habits.")
+    return 1 if hits and not warn_only else 0
 
 
 if __name__ == "__main__":

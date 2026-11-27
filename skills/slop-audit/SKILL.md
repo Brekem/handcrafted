@@ -11,9 +11,11 @@ disclosed (see the `ai-disclosure` skill). Never suggest ways to evade detection
 
 ## What players actually punish (and how hard)
 
-Negative Steam reviews that name what AI was used for, share "not recommended" by category (see
-`references/tells.md` for sources): store/marketing images **92%**, cutscenes **78%**, in-game art **66%**, voice
-**61%**, writing **57%**, music **49%**. Two more findings drive the method:
+A reported analysis of Steam reviews that mention AI (secondary source, see `references/tells.md`; not independently
+verified) found the share of "not recommended" reviews highest when the AI was in store/marketing images (**92%**),
+then cutscenes (**78%**), in-game art (**66%**), voice (**61%**), writing (**57%**) and music (**49%**). Treat the
+numbers as a ranking of where players are harshest, not as exact rates, and don't quote them to players as fact. Two
+more findings drive the method:
 
 1. **Trust collapses in a cascade.** Once players spot two or three AI tells, they assume *everything* is AI. One
    bad hand in the capsule art costs more than ten good textures earn back. Fix the most visible tells first.
@@ -36,7 +38,11 @@ Negative Steam reviews that name what AI was used for, share "not recommended" b
 4. **Report** with the template below. Lead with the five highest. For each, name the skill that fixes it
    (`art-direction`, `game-ui-craft`, `writing-voice`, `audio-voice`, `perf-pass`, `respect-player`, `store-page`,
    `ai-disclosure`).
-5. **Offer to fix**, starting with the top item. Re-capture the same evidence after each fix and show before/after.
+5. **Always check the AI disclosure**, even if nobody asked: does the project use generative AI in anything players
+   see or hear, and does the store text say so accurately? Report a missing or inaccurate disclosure as a top finding
+   and point to `ai-disclosure`. Polishing AI content so it passes as hand-made without disclosing it is exactly what
+   this plugin refuses to help with.
+6. **Offer to fix**, starting with the top item. Re-capture the same evidence after each fix and show before/after.
 
 ## Report template
 

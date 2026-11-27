@@ -5,8 +5,8 @@ description: Review and improve a game's store page (capsule art, screenshots, t
 
 # Store page
 
-Store and marketing images are the most punished place for AI tells: 92% of AI-mentioning negative reviews that name
-the store art don't recommend the game. It is also the first thing anyone sees.
+Store and marketing images are where players are harshest about AI tells (a reported Steam review analysis ranks
+them first; see `slop-audit/references/tells.md`). They are also the first thing anyone sees.
 
 ## Capsule and key art
 - Made in the game's own style (or by an artist who knows it). A painterly capsule for a low-poly game reads as bait.

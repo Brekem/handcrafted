@@ -14,7 +14,7 @@ respeto al jugador, página de tienda y declaración honesta del uso de IA.
 - **Skills:** `slop-audit`, `art-direction`, `game-ui-craft`, `writing-voice`, `audio-voice`, `perf-pass`,
   `respect-player`, `ai-disclosure`, `store-page`.
 - **Agente:** `skeptical-reviewer` (reseñador escéptico de Steam).
-- **Comandos:** `/slop-audit`, `/perf-pass`, `/disclosure`.
+- **Comando:** `/disclosure`. Cada skill también se llama directo, por ejemplo `/handcrafted:slop-audit`.
 
 El linter de texto (`skills/writing-voice/scripts/lint_text.py`) detecta frases típicas de modelos de lenguaje en
 inglés y español; solo necesita Python 3.

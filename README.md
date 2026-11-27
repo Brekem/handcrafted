@@ -30,7 +30,7 @@ then voice, writing and music; once they spot one tell, trust collapses and they
 
 Agent: `skeptical-reviewer`, a fresh-eyes pass as a skeptical Steam reviewer.
 
-Commands: `/slop-audit`, `/perf-pass`, `/disclosure`.
+Command: `/disclosure`. Every skill can also be called directly, e.g. `/handcrafted:slop-audit` or `/handcrafted:perf-pass 60 fps 1080p`.
 
 ## Install (Claude Code)
 
