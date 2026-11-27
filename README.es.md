@@ -21,7 +21,7 @@ inglés y español; solo necesita Python 3.
 
 ## Instalar
 ```
-/plugin marketplace add <ruta-o-url-git-del-repo>
+/plugin marketplace add Brekem/handcrafted
 /plugin install handcrafted@handcrafted
 ```
 

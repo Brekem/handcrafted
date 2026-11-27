@@ -35,7 +35,7 @@ Commands: `/slop-audit`, `/perf-pass`, `/disclosure`.
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add <path-or-git-url-of-this-repo>
+/plugin marketplace add Brekem/handcrafted
 /plugin install handcrafted@handcrafted
 ```
 
