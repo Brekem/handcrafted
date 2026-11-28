@@ -5,8 +5,8 @@ description: Review and improve a game's store page (capsule art, screenshots, t
 
 # Store page
 
-Store and marketing images are where players are harshest about AI tells (a reported Steam review analysis ranks
-them first; see `slop-audit/references/tells.md`). They are also the first thing anyone sees.
+The store page is the first thing anyone sees, and it decides whether they buy. A tell here reaches every player,
+including the ones who never launch the game, so `slop-audit` weights it highest.
 
 ## Capsule and key art
 - Made in the game's own style (or by an artist who knows it). A painterly capsule for a low-poly game reads as bait.

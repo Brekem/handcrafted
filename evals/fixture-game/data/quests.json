@@ -1,0 +1,6 @@
+[
+  {"id": "q1", "title": "Gather Supplies", "text": "Collect 10 driftwood for the ferryman."},
+  {"id": "q2", "title": "Clear the Path", "text": "Defeat 10 shadow crabs on the beach."},
+  {"id": "q3", "title": "Speak to the Smith", "text": "Talk to the smith in the harbor."},
+  {"id": "q4", "title": "Gather More Supplies", "text": "Collect 10 iron scraps for the smith."}
+]

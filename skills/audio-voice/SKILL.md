@@ -5,8 +5,8 @@ description: Review and improve game voice acting, music and sound so they don't
 
 # Audio and voice
 
-Voice is the second most punished area after visuals (61% of AI-mentioning negative reviews); music the least (49%),
-but "same loop everywhere" still reads as low effort.
+Players hear voices in nearly every scene, so a synthetic voice is noticed fast. Music is noticed later, but "same
+loop everywhere" still reads as low effort.
 
 ## Voice: listen for
 - Flat prosody: same pitch and pace every line, wrong word stressed, no breaths, no overlap.

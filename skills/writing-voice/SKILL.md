@@ -5,8 +5,8 @@ description: Find and rewrite dialogue, quest text, item descriptions, store cop
 
 # Writing voice
 
-Dialogue and quests are where players are most hostile to AI (83% and 77% negative in a 1.75M-player survey). The tell
-is not bad grammar; it is smooth, polite, interchangeable text.
+Players read text the whole game, so generated-sounding writing is noticed and resented. The tell is not bad grammar;
+it is smooth, polite, interchangeable text.
 
 ## 1. Lint the text
 

@@ -1,0 +1,10 @@
+[gd_resource type="Environment" load_steps=2 format=3]
+
+[sub_resource type="ProceduralSkyMaterial" id="1"]
+
+[resource]
+background_mode = 2
+sky = SubResource("1")
+tonemap_mode = 0
+glow_enabled = false
+; untouched engine defaults: procedural sky, linear tonemap, no fog, no color grading

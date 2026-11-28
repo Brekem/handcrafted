@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3]
+
+[resource]
+default_font = "res://fonts/Inter-Regular.ttf"
+Button/styles/normal = "gradient #6a5cff -> #3fa9ff, corner_radius 24, glow 0.8"
+Panel/styles/panel = "glassmorphism: blur 16, white 12% alpha"
+; same theme for main menu, HUD, inventory and dialogue

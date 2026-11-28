@@ -22,10 +22,14 @@ STRING_RE = re.compile(r'"((?:[^"\\]|\\.){4,})"')
 
 def load_terms(path):
     terms = []
+    in_section = False   # text before the first "## " heading is an intro, not terms
     with open(path, encoding="utf-8") as f:
         for raw in f:
             line = raw.strip()
-            if not line or line.startswith("#"):
+            if line.startswith("## "):
+                in_section = True
+                continue
+            if not line or line.startswith("#") or not in_section:
                 continue
             is_regex = any(ch in line for ch in "\\()[]{}?.*+|") or line == "—"
             try:

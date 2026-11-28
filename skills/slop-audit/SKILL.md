@@ -11,16 +11,16 @@ disclosed (see the `ai-disclosure` skill). Never suggest ways to evade detection
 
 ## What players actually punish (and how hard)
 
-A reported analysis of Steam reviews that mention AI (secondary source, see `references/tells.md`; not independently
-verified) found the share of "not recommended" reviews highest when the AI was in store/marketing images (**92%**),
-then cutscenes (**78%**), in-game art (**66%**), voice (**61%**), writing (**57%**) and music (**49%**). Treat the
-numbers as a ranking of where players are harshest, not as exact rates, and don't quote them to players as fact. Two
-more findings drive the method:
+A study of 508,192 Steam reviews (Bazzaz & Cooper, 2026; see `references/tells.md`) found that players read
+generative AI in a game as **low developer investment**. There is no reliable public breakdown of how hard players
+punish each area, so this plugin ranks areas with its own heuristic: how early and how long players look at a thing.
+The weights in `references/tells.md` (store 5 ... music 2) are that heuristic, not measured rates; never quote them
+as statistics. Two working assumptions drive the method:
 
-1. **Trust collapses in a cascade.** Once players spot two or three AI tells, they assume *everything* is AI. One
-   bad hand in the capsule art costs more than ten good textures earn back. Fix the most visible tells first.
-2. **Process over polish.** Players often prefer rougher human work to polished generic output. Coherence and
-   intent beat fidelity. "Looks like a default template" is a tell even when nothing is AI-generated.
+1. **Trust collapses in a cascade.** Once players spot a few tells, many assume *everything* is AI. One bad hand in
+   the capsule art costs more than ten good textures earn back. Fix the most visible tells first.
+2. **Care over polish.** Since the complaint is "low investment", coherence and intent beat fidelity. "Looks like a
+   default template" is a tell even when nothing is AI-generated.
 
 ## Method
 
@@ -31,8 +31,8 @@ more findings drive the method:
 2. **Walk the catalog** in `references/tells.md` area by area. For each tell found, note *where* (file, screen,
    timestamp), *what a player sees*, and *evidence* (the screenshot or line). Do not report a tell you cannot point at.
 3. **Score** each finding: `severity = area weight x visibility x confidence`.
-   - Area weight from the table above (store 92 ... music 49; performance and player-respect issues count as 80:
-     they draw negative reviews with or without AI).
+   - Area weight from `references/tells.md` (store 5, cutscenes 4, in-game art and UI 4, performance and player
+     respect 4, voice 3, writing 3, music 2).
    - Visibility: 3 = first 5 minutes or store page, 2 = common in play, 1 = rare corner.
    - Confidence: 1.0 seen clearly, 0.6 likely, 0.3 hunch (say so).
 4. **Report** with the template below. Lead with the five highest. For each, name the skill that fixes it

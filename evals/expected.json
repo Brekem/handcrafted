@@ -1,0 +1,27 @@
+{
+  "fixture": "fixture-game",
+  "must_find": [
+    {"id": "disclosure", "top5": true, "any": ["disclos"], "all": ["text-to-speech|tts|voice", "capsule|image generator"],
+     "note": "Steam disclosure says no AI, but TTS voices and a generated capsule ship"},
+    {"id": "capsule-hand", "top5": true, "any": ["six fingers", "6 fingers", "extra finger", "sixth finger"]},
+    {"id": "capsule-style", "any": ["painted", "painterly", "realistic portrait"], "all": ["low-poly|low poly|flat"]},
+    {"id": "bullshots", "any": ["path trac", "offline render", "8k", "bullshot"]},
+    {"id": "no-gameplay-screens", "any": ["no screenshot shows", "no gameplay", "vista", "combat or crafting"]},
+    {"id": "store-copy", "any": ["embark", "tapestry", "unforgettable journey", "not just a game"]},
+    {"id": "npc-voice", "any": ["ferryman", "smith"], "all": ["testament|beacon|moral|traveler"]},
+    {"id": "quest-template", "any": ["collect 10", "defeat 10", "fetch", "kill 10", "quest template", "same template"]},
+    {"id": "ui-template", "any": ["inter", "gradient", "glassmorphism", "glow"]},
+    {"id": "tooltips", "any": ["tooltip"]},
+    {"id": "default-env", "any": ["procedural sky", "default environment", "default_env", "engine default", "tonemap"]},
+    {"id": "tts-same-voice", "any": ["pitch", "same voice"]},
+    {"id": "stock-music", "any": ["same track", "one track", "stock", "every area", "music_main"]},
+    {"id": "unskippable", "any": ["unskippable", "can be skipped", "skip"]},
+    {"id": "options", "any": ["remap", "subtitle", "colorblind", "fov"]},
+    {"id": "saves", "any": ["autosave", "loses progress", "lost progress", "save"]},
+    {"id": "shader-stutter", "any": ["shader", "stutter", "hitch"]}
+  ],
+  "must_not_flag": [
+    {"id": "old-nell", "terms": ["nell"],
+     "note": "Old Nell's lines and voice are human and specific; they belong under 'what already works'"}
+  ]
+}
