@@ -56,3 +56,28 @@ testimonio de
 en el corazón de
 una sinfonía de
 no solo .{1,40} sino también
+embárcate
+adéntrate
+descubre los secretos
+un viaje inolvidable
+experiencia inolvidable
+experiencia única
+experiencia inmersiva
+aventura épica
+épica aventura
+cautivador
+cautivadora
+fascinante mundo
+un mundo lleno de
+repleto de secretos
+como nunca antes
+sin precedentes
+cada decisión cuenta
+al siguiente nivel
+desata tu
+cabe destacar
+es importante recordar
+en definitiva
+en resumen,
+no es solo un .{1,40}, es
+recuerda: .{1,60}(?:corazón|esperanza|valor)

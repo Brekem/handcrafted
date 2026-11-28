@@ -89,6 +89,15 @@ class LintTextTest(unittest.TestCase):
         names = [t for t, _ in lint_text.load_terms(terms)]
         self.assertEqual(names, ["foo"])
 
+    def test_spanish_phrases(self):
+        path = self.write("tienda.txt", "Embárcate en una experiencia única.\nNo es solo un juego, es un mundo vivo.\n"
+                                        "Coge la palanca, la puerta se atasca otra vez.\n")
+        code, out = run([path])
+        self.assertEqual(code, 1)
+        self.assertIn("tienda.txt:1:", out)
+        self.assertIn("tienda.txt:2:", out)
+        self.assertNotIn("tienda.txt:3:", out)
+
     def test_no_args_prints_usage(self):
         code, out = run([])
         self.assertEqual(code, 2)

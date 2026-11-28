@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 (2026-11-28)
+- Text linter: 25 more Spanish marketing and LLM phrases ("embárcate", "experiencia única", "no es solo un X, es"...),
+  with a test.
+- CI uses actions/checkout v5 and setup-python v6 (Node 24).
+
 ## 0.3.0 (2026-11-28)
 - Removed the per-area Steam figures (92/78/66/61/57/49%): the cited page does not contain them. Areas are now
   weighted 1-5 by an explicit heuristic (how early and how long players look), and the one verifiable study
