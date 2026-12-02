@@ -31,7 +31,7 @@ def load_terms(path):
                 continue
             if not line or line.startswith("#") or not in_section:
                 continue
-            is_regex = any(ch in line for ch in "\\()[]{}?.*+|") or line == "—"
+            is_regex = any(ch in line for ch in "\\()[]{}?.*+|")
             try:
                 rx = re.compile(line if is_regex else r"(?<!\w)" + re.escape(line) + r"(?!\w)", re.IGNORECASE)
             except re.error:

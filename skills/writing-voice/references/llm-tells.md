@@ -1,6 +1,8 @@
 # LLM tells in game text
 
 Hits are lines to look at, not automatic errors. The linter reads the `words` and `patterns` blocks below.
+The em dash pattern only matches a dash glued between two words ("the market—alive"), the English LLM habit; Spanish
+dialogue that opens with a dash, also inside a JSON string ("—Hola —dijo Ana—.", "—Ya voy—dijo.") don't match.
 
 ## words
 delve
@@ -38,7 +40,7 @@ harness the power
 it'?s not just .{1,40}, it'?s
 not only .{1,40} but also
 (?:\w+, ){2}and \w+[.!]
-—
+^(?!(?:.*[\s"'(:])?—).*\w—\w
 little did (?:he|she|they|you|we) know
 as an ai
 i hope this helps

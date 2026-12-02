@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.2 (2026-12-02)
+Devil's-advocate round over all 9 skills, plus a review by the `critico` agent:
+- Text linter: the em dash rule only flags a dash glued between two words ("market—alive") on a line that doesn't
+  open dialogue with a dash, so Spanish dialogue ("—Hola —dijo Ana—.", "—Ya voy—dijo.", also inside JSON strings) is
+  no longer flagged; test added (fails with the old rule).
+- `ai-disclosure`: the unsourced "players punish hidden AI more" line is replaced by a sourced case (Indie Game Awards
+  took back Clair Obscur's awards in December 2025 over undisclosed AI placeholders); the template no longer asserts
+  "made by people" for areas the inventory doesn't confirm. The inventory has a "used in development, then removed?"
+  column (that is the Clair Obscur case), and other stores are read, never guessed (`/disclosure itch`).
+- `perf-pass` (Unreal): PSO precaching dates fixed (5.1-5.2, experimental first; on by default in recent 5.x; check
+  the cvar).
+- Kept as is (checked): Bazzaz & Cooper study, Steam pre/live-generated categories, Godot 4.4 and Unity notes. The
+  rule-of-three pattern also catches plain item lists; kept, since hits are lines to reread, not errors.
+
 ## 0.3.1 (2026-11-28)
 - Text linter: 25 more Spanish marketing and LLM phrases ("embárcate", "experiencia única", "no es solo un X, es"...),
   with a test.

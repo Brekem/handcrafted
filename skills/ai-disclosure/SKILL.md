@@ -5,8 +5,10 @@ description: Inventory where generative AI touched what players see or hear, and
 
 # Honest AI disclosure
 
-Players punish hidden AI more than disclosed AI: reviews call out "dishonest" disclosures, and backlash concentrates on
-AI that is hidden or unedited. This skill makes the disclosure accurate. It never helps hide AI use, minimize it
+Hidden AI that comes out later costs more than AI disclosed up front. In December 2025 the Indie Game Awards took back
+two awards from Clair Obscur: Expedition 33 after the studio confirmed generative-AI placeholder textures it had said
+it didn't use ([PC Gamer](https://www.pcgamer.com/games/rpg/indie-game-awards-pulls-two-awards-from-clair-obscur-over-generative-ai-use-we-have-a-hard-stance-against-gen-ai-in-videogames)).
+Placeholders count if they ever shipped or if a contest or store asks about the whole development. This skill makes the disclosure accurate. It never helps hide AI use, minimize it
 misleadingly, or get around a platform's rules.
 
 ## 1. Inventory
@@ -23,15 +25,18 @@ does a player see or hear the result?
 - Tools used only behind the scenes (code assistants, efficiency tools) whose output players don't consume are not
   part of the disclosure.
 Check the current rules on the platform before publishing; they change. Other stores (itch.io, Epic, consoles) have
-their own; note each one.
+their own; read that store's current page or form, and if it has no AI field, put the same plain text in the
+description. Never guess a store's rules.
 
 ## 3. Write it plainly
 Template:
 ```
 This game uses AI-generated content in: <areas>. <What it is, e.g. "background crowd voices" or "draft textures that
-were repainted by our artist">. All characters, main art, writing and music are made by people: <names/roles or
-"our team">. <If live-generated: what it generates and the guardrails.>
+were repainted by our artist">. <Only the parts that are true:> <Characters / main art / writing / music> are made by
+people: <names/roles or "our team">. <If live-generated: what it generates and the guardrails.>
 ```
+Every sentence must match the inventory. Never copy a "made by people" line for an area the inventory marks as
+assisted or generated.
 Be specific and short. Don't bury it; don't overstate human work. If the answer is "none", say so and keep the
 inventory as proof.
 

@@ -47,6 +47,14 @@ class LintTextTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("0 hit(s)", out)
 
+    def test_em_dash_glued_flags_but_spanish_dialogue_passes(self):
+        path = self.write("en.txt", "The market—alive with color.\n")
+        code, out = run([path])
+        self.assertEqual(code, 1, out)
+        path = self.write("es.txt", "—Hola —dijo Ana—. Ven ya.\n—Ya voy—dijo.\n\"text\": \"—Ya voy—dijo.\"\n")
+        code, out = run([path])
+        self.assertEqual(code, 0, out)
+
     def test_word_boundaries(self):
         path = self.write("quest.txt", "The delver's map.\n")
         code, _ = run([path])

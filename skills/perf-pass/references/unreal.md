@@ -9,7 +9,8 @@
   reliable for GPU cost).
 
 ## Stutter
-- PSO precaching is on by default in 5.x; still warm critical materials during loading. Bundle a PSO cache for
+- PSO precaching appeared in 5.1-5.2 (experimental first) and is on by default in recent 5.x (check `r.PSOPrecaching` in your version); still
+  warm critical materials during loading. Bundle a PSO cache for
   shipping builds when the project allows.
 - Watch for `LogStreaming` hitches; move heavy loads behind loading screens or async load them earlier.
 - Garbage collection spikes: avoid spawning/destroying many UObjects per frame; pool.
