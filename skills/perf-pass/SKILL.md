@@ -11,9 +11,11 @@ cause (which setting costs how many ms, or which change of a batch made it worse
 
 ## 1. Set the budget with the owner
 Write it down: target hardware (GPU, VRAM, CPU, RAM), resolution, preset, and targets for **average and 1% low**
-(e.g. "Low, 1080p native: 30 fps 1% low; with upscaler: 60"). If the game is already above budget, the leftover is a
-**visual budget**: spend it on what the style bible asks for (lighting, shadows, density), then re-measure until the
-1% low sits just above the target.
+(e.g. "Low, 1080p native: 30 fps 1% low; with upscaler: 60"). **Even first:** the target is met when the 1% low reaches it *and* stays within 20% of the average (1% low >=
+0.8 x average). Only then is the leftover a visual budget, and spending it must not break either condition.
+Spend it on what the style bible asks for (lighting, shadows, density) and re-measure after each step: stop when the
+1% low is just above the target or the spread passes 20%, whichever comes first. If the average is high but the
+1% low is more than 20% below it, the work is pacing (hitches, streaming, shaders), not more visuals.
 
 ## 2. Build a repeatable benchmark
 - Fixed camera path through the heaviest places (town, combat, streaming boundaries), same seed, same time of day.

@@ -1,6 +1,6 @@
 {
   "name": "handcrafted",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Make games that don't feel AI-made: audit the tells players punish (store art, cutscenes, voices, writing, generic UI, default-engine look), fix performance and player-respect issues, and disclose AI use honestly.",
   "author": {
     "name": "Handcrafted contributors"

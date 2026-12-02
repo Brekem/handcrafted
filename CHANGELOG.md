@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 (2026-12-02)
+The owner's decision on the 1% low ("even first"), same wording as AAA's `performance` and `aaa-audit`:
+- `perf-pass`: the target is met when the 1% low reaches it and stays within 20% of the average; only then is the
+  leftover a visual budget, spent step by step and stopped before either condition breaks (was "until the 1% low
+  sits just above the target", which could leave lows far below the average).
+
 ## 0.4.0 (2026-12-02)
 The owner's decisions on where the three plugins (handcrafted, AAA, pensamiento-critico) contradicted each other:
 - `slop-audit`: fixes start on the top item without waiting for another round (was "offer to fix"); things that cost
