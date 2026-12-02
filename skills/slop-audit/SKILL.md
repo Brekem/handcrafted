@@ -42,7 +42,9 @@ as statistics. Two working assumptions drive the method:
    see or hear, and does the store text say so accurately? Report a missing or inaccurate disclosure as a top finding
    and point to `ai-disclosure`. Polishing AI content so it passes as hand-made without disclosing it is exactly what
    this plugin refuses to help with.
-6. **Offer to fix**, starting with the top item. Re-capture the same evidence after each fix and show before/after.
+6. **Fix**, starting with the top item, without waiting for another round (things that cost money, downloads or
+   accounts still need the owner's OK). Re-capture the same evidence after each fix and show before/after. If an
+   `aaa-audit` ran too, its pillar scores and these severities stay separate scales; don't convert one into the other.
 
 ## Report template
 

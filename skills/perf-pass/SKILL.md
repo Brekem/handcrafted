@@ -6,7 +6,8 @@ description: Measure and fix the performance problems players hate in any game, 
 # Performance pass
 
 Average FPS is not what players feel. They feel hitches, uneven frame pacing and settings that lie. Work from
-measurements, change one thing at a time, and keep the numbers.
+measurements and keep the numbers. Batch changes and measure once; change one thing at a time only to isolate a
+cause (which setting costs how many ms, or which change of a batch made it worse).
 
 ## 1. Set the budget with the owner
 Write it down: target hardware (GPU, VRAM, CPU, RAM), resolution, preset, and targets for **average and 1% low**

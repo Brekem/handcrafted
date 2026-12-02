@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 (2026-12-02)
+The owner's decisions on where the three plugins (handcrafted, AAA, pensamiento-critico) contradicted each other:
+- `slop-audit`: fixes start on the top item without waiting for another round (was "offer to fix"); things that cost
+  money, downloads or accounts still need the owner's OK. If an `aaa-audit` ran too, the two scales stay separate.
+- `perf-pass`: batch changes and measure once; one thing at a time only to isolate a cause (matches `razonable`).
+- Not changed yet: the "1% low just above the target" rule vs AAA's "within 20% of the average"; the owner hasn't
+  decided.
+- Kept on purpose: `respect-player` and `perf-pass` overlap with AAA's `ux-accessibility` and `performance`, so each
+  plugin works alone.
+
 ## 0.3.2 (2026-12-02)
 Devil's-advocate round over all 9 skills, plus a review by the `critico` agent:
 - Text linter: the em dash rule only flags a dash glued between two words ("market—alive") on a line that doesn't
